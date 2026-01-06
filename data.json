@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Amit Bind",
+        "age": 22,
+        "email": "amit@gamil.com",
+        "mobileNo": "5466738829",
+        "pin": 22,
+        "accountNo": "AA9Y3EZF4Q7S8Z4F",
+        "balance": 39000
+    },
+    {
+        "name": "Karan Singh",
+        "age": 24,
+        "email": "karan@gmail.com",
+        "mobileNo": "7546637838",
+        "pin": 7838,
+        "accountNo": "EKKERTJ97Y96NULA",
+        "balance": 0
+    }
+]
