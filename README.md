@@ -29,14 +29,14 @@ This application simulates real-world banking operations with a clean UI, secure
 ---
 
 ## 📂 Project Structure
-
+```
 bank-management-system/
 │
 ├── app.py # Main Streamlit application
 ├── data.json # Local database (ignored in Git)
 ├── main.py # Main python file
 ├── README.md # Project documentation
-
+```
 
 ---
 
